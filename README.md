@@ -23,6 +23,8 @@ The viewer uses the first model and the residue numbers in its coordinate file. 
 
 The HTML and PyMOL exports start with their own camera angles. The HTML view needs internet access to load 3Dmol.js. After editing a selection, choose **Update view** to refresh the export.
 
+If an older export stops at `cmd.read_pdb`, open the current notebook in a fresh session and regenerate the ZIP. The updated script loads the embedded coordinates with `cmd.read_pdbstr`.
+
 ## Data and scope
 
 AlphaFold mode sends the identifier to [AlphaFold DB](https://alphafold.ebi.ac.uk/). File mode uploads your coordinates to the Colab runtime. Only use files you can share with that service. The ZIP includes coordinates, group names and source metadata. Review it before sharing.
@@ -31,7 +33,7 @@ This notebook displays existing structures. A predicted model may differ from an
 
 ## Checks and credits
 
-The notebook passed format and Python syntax checks. Offline checks with synthetic coordinates exercised the two input paths, selection handling and the six files in the exported ZIP. The remote service, an interactive Colab browser session and rendering inside PyMOL remain unverified.
+The notebook passed format and Python syntax checks. Offline checks with synthetic coordinates exercised the two input paths, selection handling and the six files in the exported ZIP. A live download of the P69905 model from AlphaFold DB succeeded. PyMOL rendered the exported scripts for both the synthetic example and the downloaded model. The interactive widgets have yet to be tested in a live Colab runtime.
 
 GenomicFlow maintains this project. ChatGPT generated the original code and artwork and assisted with editing and checks.
 
