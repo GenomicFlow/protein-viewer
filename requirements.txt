@@ -1,0 +1,4 @@
+py3Dmol==2.5.5
+biopython==1.88
+requests==2.34.2
+ipywidgets==8.1.9
